@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Licensed to the Apache Software Foundation (ASF) under one or more contributor license agreements. See the NOTICE file distributed with this work for additional information regarding copyright ownership. The ASF licenses this file to You under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at
+ http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and
+ limitations under the License.
+-->
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_1.xsd"
+ version="6.1"
+ metadata-complete="true">
+ <description>
+ My Application One
+ </description> 
+<display-name>My Application One</display-name> 
+<request-character-encoding>UTF-8</request-character-encoding>
+ <!-- Define example filters --> <!-- Define servlets that are included in the example application -->
+
+<servlet> 
+    <servlet-name>AdministratorCreator</servlet-name> 
+    <jsp-file>/WEB-INF/admin/AdministratorCreator.jsp</jsp-file>
+</servlet>
+<servlet-mapping> 
+    <servlet-name>AdministratorCreator</servlet-name>
+    <url-pattern>/createAdministrator</url-pattern>
+</servlet-mapping>
+
+<servlet> 
+    <servlet-name>AdministratorAuthenticator</servlet-name> 
+    <jsp-file>/WEB-INF/admin/AdministratorAuthenticator.jsp</jsp-file>
+</servlet>
+<servlet-mapping> 
+    <servlet-name>AdministratorAuthenticator</servlet-name>
+    <url-pattern>/authenticateAdministrator</url-pattern>
+</servlet-mapping>
+
+<servlet> 
+    <servlet-name>AdministratorCreationForm</servlet-name> 
+    <jsp-file>/WEB-INF/admin/CreateAdministratorForm.jsp</jsp-file>
+</servlet>
+<servlet-mapping> 
+    <servlet-name>AdministratorCreationForm</servlet-name> 
+    <url-pattern>/getAdministratorCreationForm</url-pattern>
+</servlet-mapping>
+
+<servlet> 
+    <servlet-name>LogoutAdministrator</servlet-name> 
+    <jsp-file>/WEB-INF/admin/LogoutAdministrator.jsp</jsp-file>
+</servlet>
+<servlet-mapping> 
+    <servlet-name>LogoutAdministrator</servlet-name>
+    <url-pattern>/logoutAdministrator</url-pattern>
+</servlet-mapping>
+
+<servlet> 
+    <servlet-name>SubjectMaster</servlet-name> 
+    <jsp-file>/WEB-INF/admin/SubjectMaster.jsp</jsp-file>
+</servlet>
+<servlet-mapping> 
+    <servlet-name>SubjectMaster</servlet-name>
+    <url-pattern>/subjectMaster</url-pattern>
+</servlet-mapping>
+
+<servlet> 
+	<servlet-name>SubjectMasterAddForm</servlet-name>
+ 	<jsp-file>/WEB-INF/admin/SubjectMasterAddForm.jsp</jsp-file>
+</servlet>
+<servlet-mapping> 
+	<servlet-name>SubjectMasterAddForm</servlet-name> 
+	<url-pattern>/getSubjectMasterAddForm</url-pattern>
+</servlet-mapping>
+ 
+<servlet>
+	<servlet-name>AddSubject</servlet-name>
+ 	<jsp-file>/WEB-INF/admin/AddSubject.jsp</jsp-file>
+</servlet>
+<servlet-mapping>
+	<servlet-name>AddSubject</servlet-name>
+	<url-pattern>/addSubject</url-pattern>
+</servlet-mapping>
+
+<servlet>
+	<servlet-name>DeleteSubject</servlet-name>
+ 	<jsp-file>/WEB-INF/admin/DeleteSubject.jsp</jsp-file>
+</servlet>
+<servlet-mapping>
+	<servlet-name>DeleteSubject</servlet-name>
+	<url-pattern>/deleteSubject</url-pattern>
+</servlet-mapping>
+
+</web-app>
