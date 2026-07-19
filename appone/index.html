@@ -1,0 +1,57 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title>Login</title>
+
+<script>
+function validateForm(frm)
+{
+var isValid=true;
+
+var u=frm.username.value.trim();
+var p=frm.password.value.trim();
+
+document.getElementById("userErr").innerHTML="";
+document.getElementById("passErr").innerHTML="";
+
+if(u.length==0)
+{
+document.getElementById("userErr").innerHTML="Required";
+isValid=false;
+}
+
+if(p.length==0)
+{
+document.getElementById("passErr").innerHTML="Required";
+isValid=false;
+}
+
+return isValid;
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>Login</h2>
+
+<form method="POST" action="/appone/login" onsubmit="return validateForm(this)">
+
+Username <input type="text" name="username">
+<span id="userErr" style="color:red"></span>
+<br>
+
+Password <input type="password" name="password">
+<span id="passErr" style="color:red"></span>
+<br>
+
+<button type="submit">Login</button>
+
+</form>
+
+<br>
+<a href="/appone/registrationForm">Register</a>
+
+</body>
+</html>

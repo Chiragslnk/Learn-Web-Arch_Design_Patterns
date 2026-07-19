@@ -1,0 +1,1 @@
+javac -cp c:\tomcat11\webapps\appone\WEB-INF\classes;. *.java
