@@ -1,0 +1,17 @@
+one servlet
+create 2 cookies and add to reponse
+Cookie c1=new Cookie("nm",nn);
+Cookie c2=new Cookie("nm",nn);
+response.addCookie(c1);
+response.addCookie(c2);
+two servlet
+extract 2 cookies from request
+Cookie c[]=request.getCookies();
+if(c==null)
+{
+//something is wrong 
+}
+else
+{
+//all is good apply loop for extract cookie(iterator or array.length)
+}
